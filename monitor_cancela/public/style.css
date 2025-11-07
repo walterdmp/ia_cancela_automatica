@@ -1,0 +1,105 @@
+/* --- CSS Dark Mode --- */
+:root {
+    --cor-fundo: #1a1a2e;
+    --cor-container: #1f1f3a;
+    --cor-card: #2a2a4a;
+    --cor-texto: #e0e0e0;
+    --cor-texto-titulo: #a0a0c0;
+    --cor-verde: #00ff9d;
+    --cor-vermelho: #ff4d6d;
+    --sombra: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: var(--cor-fundo);
+    color: var(--cor-texto);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.monitor-container {
+    background-color: var(--cor-container);
+    border-radius: 16px;
+    padding: 2rem 2.5rem;
+    width: 100%;
+    max-width: 700px;
+    box-shadow: var(--sombra);
+    border: 1px solid #3a3a5a;
+}
+
+h1 {
+    text-align: center;
+    margin-top: 0;
+    margin-bottom: 2.5rem;
+    font-weight: 600;
+    color: #fff;
+}
+
+h1 i {
+    margin-right: 10px;
+    color: var(--cor-verde);
+}
+
+.data-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+}
+
+.data-card {
+    flex-grow: 1;
+    flex-basis: 250px;
+    background-color: var(--cor-card);
+    border-radius: 12px;
+    padding: 2rem;
+    text-align: center;
+    border: 1px solid #4a4a6a;
+    transition: all 0.3s ease-in-out;
+}
+
+.data-card .titulo {
+    margin: 0 0 1rem 0;
+    font-size: 1rem;
+    font-weight: 600;
+    color: var(--cor-texto-titulo);
+}
+
+.data-card .icon {
+    font-size: 3.5rem;
+    margin-bottom: 1.5rem;
+    display: block;
+    color: #fff;
+    transition: color 0.3s ease;
+}
+
+.data-card .valor {
+    font-size: 2.75rem;
+    font-weight: 700;
+    line-height: 1.2;
+    color: #fff;
+    transition: color 0.3s ease;
+}
+
+.data-card .valor span {
+    font-weight: 700;
+}
+
+/* --- Estilos Dinâmicos (Glow) --- */
+.status-aberta { color: var(--cor-verde) !important; }
+.status-fechada { color: var(--cor-vermelho) !important; }
+
+#card-status.aberta {
+    border-color: var(--cor-verde);
+    box-shadow: 0 0 20px rgba(0, 255, 157, 0.4);
+}
+#card-status.fechada {
+    border-color: var(--cor-vermelho);
+    box-shadow: 0 0 20px rgba(255, 77, 109, 0.4);
+}

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <title>Monitor Cancela | Dark</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="monitor-container">
+        <h1><i class="fas fa-tasks"></i> Dashboard da Cancela</h1>
+        
+        <div class="data-grid">
+            <div class="data-card" id="card-distancia">
+                <p class="titulo">Distância do Sensor</p>
+                <i class="icon fas fa-ruler-combined"></i>
+                <div class="valor">
+                    <span id="distancia">---</span> cm
+                </div>
+            </div>
+            
+            <div class="data-card" id="card-status">
+                <p class="titulo">Status da Cancela</p>
+                <i id="status-icon" class="icon fas fa-question-circle"></i>
+                <div class="valor">
+                    <span id="status">Carregando...</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="/socket.io/socket.io.js"></script>
+    
+    <script src="script.js" defer></script>
+</body>
+</html>
